@@ -1,0 +1,100 @@
+html, body{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+h1, h2, h3, h4, h5, h6{
+    font-family: "Rubik Wet Paint", system-ui;
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.sc{
+    display: flex;
+    gap: 10px;
+}
+.sc>p{
+        font-size: 50px;
+}
+body{
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("This isn't the twilight I remember___.jfif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    animation: bg 5s infinite;
+    font-family: "Ysabeau Infant", sans-serif;
+}
+.menu{
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+    background-color: #631d25;
+    margin: 0;
+    padding: 10px;
+}
+.menu > li > a {
+    text-decoration: none;
+    color: aliceblue;
+}
+h1, h2, p, li{
+    color: aliceblue;
+}
+article{
+    padding: 24px;
+    min-height: 100vh;
+}
+h1{
+    font-weight: 800;
+    font-size: 34px;
+}
+img{
+    width: 400px;
+    height: auto;
+}
+.wrapper{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.card{
+    max-width: 400px;
+}
+.card > img{
+    border-radius: 8px;
+    width: 300px;
+    height: auto;
+}
+iframe{
+    width: 100%;
+}
+.f{
+    display: flex;
+    gap: 10px;
+}
+
+@media screen and (max-width: 1000px) {
+    .f{
+        flex-direction: column;
+    }
+}
+@keyframes bg {
+    0%{    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("This isn't the twilight I remember___.jfif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;}
+    50%{
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("завантаження (1).jfif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    }
+    100%{
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("Twilight - Vertically Filmed.jfif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    }
+}
